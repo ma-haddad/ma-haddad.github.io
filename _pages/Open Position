@@ -4,3 +4,60 @@ title: "Open position in my group"
 permalink: /Open Position/
 author_profile: true
 ---
+<section aria-labelledby="op-admission">
+  <h2 id="op-admission">International Student Admission</h2>
+  <p><strong>MSc and PhD Research Opportunities in Nonlinear Optics, Photonics, and Laser Spectroscopy</strong></p>
+  <p>The Department of Physics at Yazd University, Iran, welcomes applications from international students interested in joining the Laser Spectroscopy Research Group (LSRG) for master&rsquo;s (MSc) or doctoral (PhD) studies.</p>
+</section>
+
+<section aria-labelledby="op-apply">
+  <h2 id="op-apply">Admission Information</h2>
+  <ul>
+    <li><strong>Programmes:</strong> MSc and PhD</li>
+    <li><strong>Intake:</strong> Second semester of the 2026&ndash;2027 academic year (1405&ndash;1406)</li>
+    <li><strong>Application deadline:</strong> <time datetime="2026-12-31">31 December 2026</time></li>
+    <li><strong>International Admissions Office:</strong> <a href="mailto:apply@yazd.ac.ir">apply@yazd.ac.ir</a></li>
+  </ul>
+  <p><a class="btn btn--primary" href="https://admission.yazd.ac.ir/apply/">Apply online through Yazd University</a></p>
+</section>
+
+<section aria-labelledby="op-research">
+  <h2 id="op-research">Research Areas</h2>
+  <p>We study light&ndash;matter interactions and develop laser-based techniques to investigate the optical and spectroscopic properties of natural, biological, and advanced materials. Our research areas include:</p>
+  <ul>
+    <li>Nonlinear optics</li>
+    <li>Laser spectroscopy and photonics</li>
+    <li>Natural and bio-based materials</li>
+    <li>Advanced optical materials</li>
+    <li>Synchrotron-based materials characterization</li>
+  </ul>
+</section>
+
+<section aria-labelledby="op-eligibility">
+  <h2 id="op-eligibility">Who Should Apply?</h2>
+  <p>We welcome candidates with backgrounds in physics, applied physics, atomic and molecular physics, optics and photonics, materials science and engineering, chemistry, or related fields. We particularly encourage applicants interested in experimental research, laser systems, optical measurements, spectroscopy, or interdisciplinary projects.</p>
+</section>
+
+<section aria-labelledby="op-publications">
+  <h2 id="op-publications">Selected Publications</h2>
+  <ol>
+    <li><a href="https://doi.org/10.1007/s12161-023-02514-4">Non-linear Optical Response as a Food Authentication: Investigation of Non-linear Optical Properties of Edible Oils by Spatial Self-Phase Modulation (SSPM) Method</a>.</li>
+    <li><a href="https://doi.org/10.1038/s41598-024-69170-4">Optical Nonlinearity and All-Optical Switching in Pumpkin Seed Oil Based on the Spatial Cross-Phase Modulation (SXPM) Technique</a>.</li>
+    <li><a href="https://doi.org/10.1038/s41598-025-88576-2">Exploring the Thermal-Induced Optical Nonlinearity of Crude Oil via Spatial Self-Phase Modulation Technique</a>.</li>
+    <li><a href="https://doi.org/10.1177/00037028261474595">Synchrotron-Based X-ray Fluorescence Profiling of Asphaltene Deposits: Overcoming Atmospheric and Scattering Interferences for Enhanced Elemental Characterization</a>.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="op-yazd">
+  <h2 id="op-yazd">Studying at Yazd University</h2>
+  <p>Yazd University offers English-taught programmes, affordable tuition, and opportunities to participate in research projects and scientific collaborations. The university is located in Yazd, whose historic city is a UNESCO World Heritage Site.</p>
+</section>
+
+<section aria-labelledby="op-contact">
+  <h2 id="op-contact">Contact for Research Opportunities</h2>
+  <p><strong>Dr. Mohammad Ali Haddad</strong><br>
+  Associate Professor of Atomic and Molecular Physics<br>
+  Department of Physics, Yazd University, Iran<br>
+  <a href="mailto:mahaddad@yazd.ac.ir">mahaddad@yazd.ac.ir</a></p>
+  <p>If you are interested in joining the group, please email me with your CV, a summary of your academic background, and a brief statement of your research interests.</p>
+</section>
