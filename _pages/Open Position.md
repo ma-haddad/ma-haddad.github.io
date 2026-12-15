@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Open position"
+title: "Open Position"
 permalink: /Open Position/
 author_profile: true
 ---
